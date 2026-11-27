@@ -53,8 +53,8 @@ function About() {
 
       {/* Botão */}
       <motion.a
-        href="/cv_pedro_silva.docx"
-        download
+        href="/cv_pedro_silva.pdf"
+        target="_blank"
         initial={{
           opacity: 0,
           y: 10,
